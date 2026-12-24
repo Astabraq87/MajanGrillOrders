@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Majan Grill Orders</string>
+    <string name="company_header">MAJAN GRILL RESTAURANT</string>
+    <string name="company_tagline">Muscat, Sultanate of Oman</string>
+
+    <string name="splash_subtitle">Food ordering system</string>
+
+    <string name="login_title">Account login</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="go_register">New customer? Create an account</string>
+
+    <string name="register_title">New customer registration</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_phone">Mobile number</string>
+    <string name="hint_confirm">Confirm password</string>
+    <string name="btn_register">REGISTER</string>
+    <string name="btn_clear">CLEAR</string>
+    <string name="btn_back">BACK</string>
+
+    <string name="order_title">Place an order</string>
+    <string name="label_dish">Choose a dish</string>
+    <string name="label_quantity">Quantity</string>
+    <string name="hint_quantity">Number of portions</string>
+    <string name="price_placeholder">Unit price: ---</string>
+    <string name="breakdown_placeholder">The amount appears here after Calculate</string>
+    <string name="welcome_customer">Customer: %1$s</string>
+
+    <string name="btn_calculate">CALCULATE</string>
+    <string name="btn_insert">INSERT</string>
+    <string name="btn_reset">RESET</string>
+    <string name="btn_report">REPORT VIEW</string>
+    <string name="btn_close">CLOSE</string>
+    <string name="btn_update">UPDATE</string>
+    <string name="btn_delete">DELETE</string>
+    <string name="btn_add_item">ADD DISH</string>
+    <string name="btn_remove_item">REMOVE DISH</string>
+
+    <string name="admin_title">Manager dashboard</string>
+    <string name="welcome_manager">Signed in as %1$s</string>
+    <string name="label_selected_record">Selected record (locked)</string>
+    <string name="hint_record_id">Order number</string>
+    <string name="hint_record_details">Customer and dish</string>
+    <string name="hint_record_quantity">Quantity</string>
+    <string name="label_orders_list">Saved orders</string>
+
+    <string name="report_title_manager">All restaurant orders</string>
+    <string name="report_title_customer">My orders</string>
+
+    <string name="login_subtitle">Sign in to order or to manage the restaurant</string>
+    <string name="register_subtitle">Your mobile number is used if the kitchen needs to call you about an order.</string>
+    <string name="dialog_update_hint">Type the corrected number of portions. The amount is worked out again from the dish price.</string>
+
+    <string name="hint_new_quantity">New quantity</string>
+    <string name="hint_item_name">Dish name</string>
+    <string name="hint_item_category">Category</string>
+    <string name="hint_item_price">Price in OMR</string>
+</resources>

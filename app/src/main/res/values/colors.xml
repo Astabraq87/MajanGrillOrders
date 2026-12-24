@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_maroon">#7A2E23</color>
+    <color name="brand_maroon_dark">#5B1F17</color>
+    <color name="brand_amber">#E2A33C</color>
+    <color name="cream_background">#FFF7EE</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_dark">#2C2622</color>
+    <color name="text_muted">#7A6E66</color>
+    <color name="line_soft">#E4D7C9</color>
+    <color name="danger_red">#B23A2F</color>
+    <color name="leaf_green">#3F7D58</color>
+</resources>
